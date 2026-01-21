@@ -1,0 +1,4 @@
+export default [{"Area":"West Queen West","Housing Type":"Single-Detached","Percentage":1.0832},{"Area":"West Queen West","Housing Type":"Semi-Detached","Percentage":3.3095},{"Area":"West Queen West","Housing Type":"Row","Percentage":6.926},{"Area":"West Queen West","Housing Type":"High-rise Apartment","Percentage":63.161},{"Area":"West Queen West","Housing Type":"Low-rise Apartment","Percentage":20.522},{"Area":"West Queen West","Housing Type":"Duplex","Percentage":4.9983},{"Area":"Toronto CMA","Housing Type":"Single-Detached","Percentage":38.9745},{"Area":"Toronto CMA","Housing Type":"Semi-Detached","Percentage":7.2539},{"Area":"Toronto CMA","Housing Type":"Row","Percentage":9.2935},{"Area":"Toronto CMA","Housing Type":"High-rise Apartment","Percentage":31.0647},{"Area":"Toronto CMA","Housing Type":"Low-rise Apartment","Percentage":9.4514},{"Area":"Toronto CMA","Housing Type":"Duplex","Percentage":3.962}]
+
+
+
